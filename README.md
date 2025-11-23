@@ -74,11 +74,10 @@ npm run dev
 
 ```
 src/
-├─ pages/
+├─ components/
 │  ├─ SummaryPage.tsx
 │  ├─ StartPage.tsx
 │  ├─ FormPage.tsx
-├─ components/
 │  ├─ AIInterviewPage.tsx     # Main interview component
 ├─ utils/
 │  ├─ groqClient.ts           # API call to Groq (uses VITE_GROQ_API_KEY)
