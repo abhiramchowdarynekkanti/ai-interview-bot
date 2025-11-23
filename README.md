@@ -11,7 +11,6 @@ A React + TypeScript local AI-powered interview practice platform that simulates
 * **Text-to-Speech**: AI questions are read aloud using browser TTS.
 * **Mute/Unmute and End Call controls**: Simple, round buttons for better UX.
 * **AI-generated questions**: Dynamic questions based on your resume and chosen sector.
-* **Local-only execution**: Runs entirely in the browser with low latency. No backend needed.
 * **Groq API integration**: Fetch AI questions from the Groq API using `VITE_GROQ_API_KEY` stored in `.env`.
 
 ---
@@ -22,7 +21,7 @@ A React + TypeScript local AI-powered interview practice platform that simulates
 * **Bundler / Dev Server**: Vite
 * **Audio/Video**: MediaRecorder API, Web Audio API
 * **Speech**: Browser `speechSynthesis`
-* **AI**: Groq API
+* **AI**: Groq API ( llama-3.1-8b-instant & whisper-large-v3 )
 * **Styling**: Inline React styles
 
 ---
